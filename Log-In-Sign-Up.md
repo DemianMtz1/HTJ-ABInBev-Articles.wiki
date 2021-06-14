@@ -1,1 +1,1 @@
-In this section.
+In this section, you could log in to the application using your credentials or you could navigate to Sign Up and create one.
