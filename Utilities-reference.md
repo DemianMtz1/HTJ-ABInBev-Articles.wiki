@@ -23,6 +23,19 @@
 | getFavoriteArticles() |   Will returns all the articles saved as favorites of any user  | Object {article} |
 | putArticle() |   Will update any article information filtered by slug  | Object {article} |
 
+## validations.js
+
+| Method   |      Description      | Return |
+|----------|:-------------:|------:|
+| showAlertSignIn() |  Will show an alert if one of the required fields are empty | Alert |
+| showAlertSignUp() |  Will show an alert if one of the required fields are empty | Alert |
+| showAlertCreateArticle() |   Will show an alert if one of the required fields are empty  | Alert |
+| showAlertUpdate() |   Will show an alert if all the fields are empty  | Alert |
+| showAlertComment() |  Will show an alert if all the fields are empty | Alert |
+| validateEmptyValues() |  Will return a boolean if the value are empty  | Boolean |
+| validateEmailFormat() |  Will return a false if the email ain't in the correct format| Boolean |
+| filterValidTags() |  Will returns the tags with the correct format | [tags] |
+
 
 
 
