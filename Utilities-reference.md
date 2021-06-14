@@ -2,6 +2,8 @@
 
 | Method   |      Description      | Return |
 |----------|:-------------:|------:|
+| postUser() |  Will return the user registration information and a JWT Token | String |
+| postLogin() |  Will return the user credentials information and a JWT Token | Object {users} |
 | getToken() |  Get your current token that is saved in your LocalStorage | String |
 | getGlobalArticles() |  Will return all the articles using pagination as a reference to filter 20 articles | Object {articles} |
 | getArticlesByFeed() |  Will return articles in base of your followed users | Object {articles} |
