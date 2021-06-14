@@ -12,6 +12,6 @@ Dependencies List(Check the official documentation for more details):
 	- [React-Navigation/stack](https://reactnavigation.org/docs/hello-react-navigation)
 	- [React-Navigation/tabs](https://reactnavigation.org/docs/tab-based-navigation)
 
-To install the dependencies in your local you should run the commands
+To install the dependencies and run the project in your local you should run the commands
 
 `npm install` or `expo start`
