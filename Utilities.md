@@ -1,1 +1,2 @@
-In this section, you could log in to the application using your credentials or you could navigate to Sign Up and create one.
+In this folder you will find two JavaScript files the first one
+- services.js
