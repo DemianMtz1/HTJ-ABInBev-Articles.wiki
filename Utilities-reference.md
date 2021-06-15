@@ -24,6 +24,11 @@
 | getIsFavoriteArticle() |   Will returns an article details to get if are saved as favorite  | Object {article} |
 | getFavoriteArticles() |   Will returns all the articles saved as favorites of any user  | Object {article} |
 | putArticle() |   Will update any article information filtered by slug  | Object {article} |
+| postUser() |   Will register a user that pass the validations and returns a JWT Token  | Object {user} |
+| postLogin() |  Will returns user information and a JWT Token | Object {user} |
+| postFollowByUsername() |  Will following a user | Object {user} |
+| deleteFollowByUsername() |  Will remove the follow from any user | Object {user} |
+| getIsFollowing() |  Will returns a true boolean if you are following the filtered user| Boolean |
 
 ## validations.js
 
