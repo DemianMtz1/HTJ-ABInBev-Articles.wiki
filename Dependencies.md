@@ -14,4 +14,4 @@ Dependencies List(Check the official documentation for more details):
 
 To install the dependencies and run the project in your local you should run the commands
 
-`npm install` or `expo start`
+`npm install` or `expo install`
